@@ -31,7 +31,13 @@ function App() {
     // mobile: page has a margin, desktop (md:) fills the whole screen
     <div className="min-h-screen bg-[#ecebff] p-[15px_17px] md:bg-white md:p-0 dark:bg-[#121120] dark:md:bg-[#1c1b2e]">
       <div className="mx-auto flex max-w-[ 480px] flex-col overflow-hidden rounded-3xl bg-white shadow-[0_18px_45px_rgba(79,70,229,0.16)] md:min-h-screen md:max-w-none md:rounded-none md:shadow-none dark:bg-[#1c1b2e]">
-        <Header title="My Tasks" date="Saturday, 31 October 2026" />
+        <Header title="My Tasks"
+          date={new Date().toLocaleDateString('en-US', {
+          month: 'long',
+          day: 'numeric',
+          year: 'numeric',
+          })}
+        />
 
         <div className="mx-auto w-full max-w-[ 1000px] flex-1">
           <FilterTabs tabs={tabs} />
