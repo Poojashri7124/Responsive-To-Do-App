@@ -49,7 +49,6 @@ https://responsive-to-do-app.onrender.com/
 - **React Router** (`NavLink`, `useParams`, `useNavigate`)
 - **Tailwind CSS** (responsive breakpoints and `dark:` classes)
 - **API:** [json-server](https://github.com/typicode/json-server) – a local REST API (`http://localhost:3001/todos`) that saves the todos in `db.json`
-  - The TypeScript practice app loads users from [JSONPlaceholder](https://jsonplaceholder.typicode.com/users)
 
 🚀 How to run locally
 
@@ -83,14 +82,6 @@ Open the address that `npm run dev` prints (usually http://localhost:5173).
 ```
 
 > If json-server is not running, the app shows the message "Could not load todos. Is json-server running on port 3001?"
-
-### TypeScript practice app
-
-```bash
-cd ts-react-practice
-npm install
-npm run dev
-```
 
  📂 Project structure
 
