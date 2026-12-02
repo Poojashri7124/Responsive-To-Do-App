@@ -48,7 +48,6 @@ https://responsive-to-do-app.onrender.com/
 - **Redux Toolkit** + React Redux (`createSlice`, `createAsyncThunk`, selectors)
 - **React Router** (`NavLink`, `useParams`, `useNavigate`)
 - **Tailwind CSS** (responsive breakpoints and `dark:` classes)
-- **TypeScript** – practice mini app in [`ts-react-practice/`](ts-react-practice) (typed props, hooks, events and a typed Redux Toolkit counter)
 - **API:** [json-server](https://github.com/typicode/json-server) – a local REST API (`http://localhost:3001/todos`) that saves the todos in `db.json`
   - The TypeScript practice app loads users from [JSONPlaceholder](https://jsonplaceholder.typicode.com/users)
 
@@ -118,4 +117,6 @@ db.json                  json-server database
 - **Phase 5 – Context and custom hooks:** Removed prop drilling with Context and `useReducer`, and wrote custom hooks like `useLocalStorage` for the saved dark mode.
 - **Phase 6 – Validation and Tailwind:** Built form validation (controlled inputs, errors in state, `onBlur`, trimmed values) and converted all CSS to Tailwind with mobile-first breakpoints and `dark:` classes.
 - **Phase 7 – Redux Toolkit:** Moved the todos into a Redux store with `createSlice`, `createAsyncThunk` and `createSelector`, and checked every action in Redux DevTools.
+- Phase 8 – TypeScript Migration: Converted all React components and files from JavaScript (.jsx) to TypeScript (.tsx). Added interfaces and types for Todo, props, state, API responses and Redux actions. Used type-safe hooks like useAppDispatch and useAppSelector to improve code reliability.
+- Phase 9 – Final Cleanup and Deployment: Removed unused files, imports and console logs. Moved API URLs into environment variables using .env and import.meta.env.VITE_API_URL. Updated the README with project details, features and screenshots, tested the production build, and deployed the application using Render.
 - **TypeScript practice:** Typed component props, `useState<T>`, form events and a Redux Toolkit slice with `PayloadAction`, `RootState`, `AppDispatch` and typed hooks.
